@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rebelking — Stream</title>
+  <meta name="description" content="Rebelking — streamer. Twitch, socials, videos and sponsors." />
+  <style>
+    :root{
+      --bg:#0b0b0b; --muted:#bdbdbd; --accent:#ff6a00; --panel:#121212;
+      --maxw:1100px;
+      --radius:12px;
+      --gap:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:Inter,system-ui,Arial,sans-serif;
+      background:linear-gradient(180deg,#070707 0%, #0f0f0f 100%);
+      color:#eee; -webkit-font-smoothing:antialiased;
+    }
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:24px;}
+    header{display:flex;align-items:center;gap:16px;padding:28px;border-radius:14px;background:
+      linear-gradient(180deg, rgba(255,90,0,0.06), rgba(0,0,0,0.12)); margin-bottom:22px;}
+    .brand{flex:1}
+    .brand h1{margin:0;font-size:22px;letter-spacing:0.4px;color:var(--accent)}
+    .brand p{margin:2px 0 0;color:var(--muted);font-size:14px}
+    .actions a{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;
+      font-weight:600;background:linear-gradient(90deg,#ff7a1a,#ffd860);color:#000}
+    nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;padding:8px 10px;border-radius:8px}
+    .hero{
+      background-image: url('REPLACE_ME_HERO.jpg');
+      background-size:cover;background-position:center;border-radius:12px;padding:44px;color:#fff;
+      position:relative; overflow:hidden; margin-bottom:22px;
+    }
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.6))}
+    .hero .inner{position:relative;z-index:2;max-width:900px}
+    .hero h2{margin:0 0 8px;font-size:28px;color:var(--accent)}
+    .panel{background:var(--panel);padding:18px;border-radius:var(--radius);box-shadow:0 6px 24px rgba(0,0,0,0.5)}
+    .grid{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+    @media(min-width:880px){ .grid{grid-template-columns:2fr 1fr} }
+    .stream-box iframe{width:100%;height:360px;border-radius:10px;border:0}
+    .socials{display:flex;gap:10px;flex-wrap:wrap}
+    .socials a{padding:8px 12px;background:#111;border-radius:8px;text-decoration:none;color:var(--muted)}
+    .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+    .video-card{background:#0f0f0f;padding:8px;border-radius:10px}
+    .sponsors img{max-width:100%;height:48px;object-fit:contain;opacity:0.95}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #222;background:#070707;color:#eee}
+    form button{background:var(--accent);border:none;padding:10px 14px;border-radius:8px;font-weight:700;color:#000;margin-top:8px}
+    footer{margin-top:28px;padding:18px;color:var(--muted);text-align:center;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Rebelking_1</h1>
+        <p>Where Fire Meets Chaos — Streamer • Gamer • Mischief</p>
+      </div>
+      <div class="actions">
+        <a href="https://www.twitch.tv/rebelking_1" target="_blank" rel="noopener">Watch Live</a>
+      </div>
+    </header>
+
+    <div class="hero panel" role="banner" aria-label="Hero">
+      <div class="inner">
+        <h2>Rebelking — Where Fire Meets Chaos</h2>
+        <p>I stream PUBG, GTA, strategy and chaos. Sit back, chat, and enjoy the wreckage.</p>
+      </div>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="#live">Live</a>
+      <a href="#about">About</a>
+      <a href="#videos">Videos</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="grid">
+      <!-- Left column -->
+      <section id="live" class="panel">
+        <h3>Live Stream</h3>
+        <div class="stream-box" style="margin-top:12px">
+          <iframe src="https://player.twitch.tv/?channel=rebelking_1&parent=rebelkingstreaming.github.io" allowfullscreen></iframe>
+        </div>
+        <p style="margin-top:10px;color:var(--muted)">Follow: <strong>@rebelking_1</strong></p>
+      </section>
+
+      <!-- Right column -->
+      <aside class="panel" style="height:100%">
+        <h4>About</h4>
+        <p style="color:var(--muted)">I’m Rebelking — gamer, streamer, troublemaker. I keep schedule loose, content wild, and the chat savage.</p>
+
+        <div style="height:14px"></div>
+        <h4>Social</h4>
+        <div class="socials">
+          <a href="https://www.twitch.tv/rebelking_1" target="_blank">Twitch</a>
+          <a href="https://youtube.com/@twitch_streamers_01" target="_blank">YouTube</a>
+          <a href="https://vm.tiktok.com/ZSHWWWFGMoyDW-gVw8Q/" target="_blank">TikTok</a>
+          <a href="https://discord.gg/REPLACE_ME" target="_blank">Discord</a>
+        </div>
+
+        <div style="height:14px"></div>
+        <h4>Now Playing</h4>
+        <p style="color:var(--muted);font-size:14px">Latest highlights and clips — click a video to watch.</p>
+        <div class="videos">
+          <div class="video-card"><iframe width="100%" height="140" src="https://www.youtube.com/embed/REPLACE_VIDEO_ID" title="video"></iframe></div>
+          <div class="video-card"><iframe width="100%" height="140" src="https://www.youtube.com/embed/REPLACE_VIDEO_ID2" title="video"></iframe></div>
+        </div>
+      </aside>
+
+      <!-- Full width bottom -->
+      <section id="videos" class="panel" style="grid-column:1/-1;margin-top:18px">
+        <h3>Video Highlights</h3>
+        <div class="videos" style="margin-top:12px">
+          <div class="video-card"><iframe width="100%" height="200" src="https://www.youtube.com/embed/REPLACE_VIDEO_ID"></iframe></div>
+          <div class="video-card"><iframe width="100%" height="200" src="https://www.youtube.com/embed/REPLACE_VIDEO_ID2"></iframe></div>
+          <div class="video-card"><iframe width="100%" height="200" src="https://www.youtube.com/embed/REPLACE_VIDEO_ID3"></iframe></div>
+        </div>
+      </section>
+
+      <section id="sponsors" class="panel" style="grid-column:1/-1">
+        <h3>Sponsors</h3>
+        <p>Support my streams directly 🔥</p>
+        <a href="https://flutterwave.com/donate/rueh8vanwjgo" target="_blank" style="display:inline-block;padding:10px 20px;background:linear-gradient(90deg,#ff7a1a,#ffd860);color:#000;font-weight:700;border-radius:8px;text-decoration:none">Donate</a>
+      </section>
+
+      <section id="contact" class="panel" style="grid-column:1/-1">
+        <h3>Contact</h3>
+        <p style="color:var(--muted)">For collabs or inquiries, reach me via Discord or socials above.</p>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Rebelking_1 — Follow on <a href="https://www.twitch.tv/rebelking_1" target="_blank">Twitch</a>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
